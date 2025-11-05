@@ -1,0 +1,25 @@
+{
+  "app": "OneMCC",
+  "channel": "stable",
+  "latest": {
+    "version": "5.4.2.17",
+    "build_number": 20251105,
+    "released": "2025-11-05T13:30:00+01:00",
+    "checksum": "a3b9f7d6c5e442fb8a7b93a53b4b2d14f6798b3f",
+    "size_mb": 83.4,
+    "url": "https://cdn.onemcc.com/releases/OneMCC_5.4.2.17.zip",
+    "notes": [
+      "Improved DCU compliance scan reliability",
+      "Added background service restart detection",
+      "Minor UI refinements in Launcher"
+    ]
+  },
+  "previous": [
+    {
+      "version": "5.4.2.16",
+      "released": "2025-11-03T09:00:00+01:00",
+      "url": "https://cdn.onemcc.com/releases/OneMCC_5.4.2.16.zip"
+    }
+  ],
+  "signature": "MIICXQIBAAKBgQC1v5XhA6H7h...."
+}
